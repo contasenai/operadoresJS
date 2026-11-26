@@ -18,16 +18,24 @@
 
    Calcule e exiba os 4 resultados no console.
    ========================================================================== */
-   precoCafe = 8.50;
-   precoBolo = 12.00;
-   taxaOperacional = 15.00;
-   clientes = 30;
-   totalBiscoito = 125;
-   quantCaixa = 6
+   const precoCafe = 8.50;
+   const quantidadeVendidacafe = 42
+   const precoBolo = 12.00;
+   const quantidadeVendidabolo = 18
+   const taxaOperacional = 15.00;
+   const clientesAtendidos = 30;
+   const totalCookies = 125;
+   const quantidadeCaixa = 6
 
-   faturamento_bruto = (8 * 42) + (12.00 * 18)
-   faturamento_líquido = 573 - 15
-   ticket_medio 573 / 125
+   const faturamentoBruto = (precoCafe * quantidadeVendidacafe) + (precoBolo * quantidadeVendidabolo)
+   const faturamentoLíquido = faturamentoBruto - taxaOperacional
+   const ticketMedio = faturamentoBruto / clientesAtendidos
+   const sobraCookies = totalCookies % quantidadeCaixa
+
+   
+
+  
+
 
 
 /* ==========================================================================
@@ -51,9 +59,17 @@
    5. O saldo do cliente cobre o valor da compra?
    ========================================================================== */
 
+   let idade = 17
+   let codigoFormulario = "100"
+   let codigoNumero = 100
+   let saldoDisponivel = 250.00
+   let valorCompra = 250.00
 
-
-
+   console.log(idade>18)
+   console.log(codigoFormulario = saldoDisponivel >100)
+   console.log(codigoNumero = valorCompra >100)
+   console.log(saldoDisponivel = codigoNumero >250.00)
+   console.log(valorCompra === saldoDisponivel >250.00)
 
 /* ==========================================================================
    EXERCÍCIO 3: CONCESSÃO DE BENEFÍCIOS
